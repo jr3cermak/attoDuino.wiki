@@ -4,9 +4,5 @@ Launched via [Kickstarter](https://www.kickstarter.com/projects/1756272518/attod
 
 The original schematic can be found in the docs directory of this repo.
 
-# Arduino IDE 1.8.2 (MacOS 10.10.*)
-
-Installation:
-* Download this repo as a zip file.  Likely attoDuino-master.zip.
-* unzip attoDuino-master.zip (should create a directory attoDuino-master)
-* Note the install location of the Arduino IDE
+# Installation instructions
+* [Arduino IDE 1.8.2 (MacOS-10.10.*)](https://github.com/jr3cermak/attoDuino/wiki/Arduino-IDE-1.8.2-(MacOS-10.10.*))
