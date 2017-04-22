@@ -1,4 +1,5 @@
 # Arduino IDE 1.8.2 (MacOS 10.10.*)
+* Also works with Arduino IDE 1.6.5
 
 Installation:
 * Install Arduino IDE
