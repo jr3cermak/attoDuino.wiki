@@ -5,4 +5,4 @@ Launched via [Kickstarter](https://www.kickstarter.com/projects/1756272518/attod
 The original schematic can be found in the docs directory of this repo.
 
 # Installation instructions
-* [Arduino IDE 1.8.2 (MacOS-10.10.*)](https://github.com/jr3cermak/attoDuino/wiki/Arduino-IDE-1.8.2-(MacOS-10.10.*))
+* [Arduino IDE](https://github.com/jr3cermak/attoDuino/wiki/Arduino-IDE)
