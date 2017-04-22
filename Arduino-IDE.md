@@ -14,6 +14,9 @@ The following combinations have confirmed to work:
 * unzip attoDuino-master.zip (should create a directory attoDuino-master)
 * mkdir /Applications/Arduino.app/Contents/Java/hardware/attoDuino
 * mv attoDuino-master /Applications/Arduino.app/Contents/Java/hardware/attoDuino/cortex-m4
+## Arduino IDE
+* Set Board to AttoDuino Pro BT (mac or win).  Did someone figure out a Linux version?
+* Set Port to the paired port via Bluetooth
 ## Flash
 ### Updating flash from the IDE
 * Power up holding the left button (power connector is at the bottom) 
@@ -25,7 +28,6 @@ The following combinations have confirmed to work:
 # Successful upload
 This is what a successful upload should look like.
 ```
-Build options changed, rebuilding all
 Sketch uses 22080 bytes (8%) of program storage space. Maximum is 256000 bytes.
 
 Application    : /var/folders/tc/22hcr2912959143hwnk51wf00000gn/T/arduino_build_305619/AttoTest.ino.bin
