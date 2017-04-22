@@ -116,7 +116,6 @@ Remaining Bytes: 00024196
 00007036
 00006816
 00006596
-Invalid library found in /Applications/Arduino.app/Contents/Java/hardware/attoDuino/cortex-m4/libraries/Filters: /Applications/Arduino.app/Contents/Java/hardware/attoDuino/cortex-m4/libraries/Filters
 00006376
 00006156
 00005936
