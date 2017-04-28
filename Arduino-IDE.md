@@ -2,7 +2,7 @@
 The following combinations have confirmed to work:
 * MacOS 10.10.*
   * Arduino IDE 1.8.2
-* MacOS 11.10.*
+* MacOS 10.11.*
   * Arduino IDE 1.6.5
   * Arduino IDE 1.8.2
 * Linux
