@@ -6,7 +6,7 @@ The following combinations have confirmed to work:
   * Arduino IDE 1.6.5
   * Arduino IDE 1.8.2
 * Linux
-  * Ubuntu 16.*
+  * [Ubuntu](https://github.com/jr3cermak/attoDuino/wiki/Linux-Ubuntu) 16.*
     * Arduino IDE 1.8.2
 ## Installation
 * Install Arduino IDE
